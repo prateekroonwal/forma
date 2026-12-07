@@ -19,6 +19,17 @@ Forma replaces headless Blender's 3D mesh modeling, boolean, and studio-preview 
 
 ---
 
+## Install as a Claude skill / plugin
+
+In Claude Code (or the Code tab in Claude Desktop), this repo installs the Forma skill and the Forma MCP server in one step (needs [Node.js](https://nodejs.org)):
+
+```
+/plugin marketplace add prateekroonwal/forma
+/plugin install forma@forma
+```
+
+Restart Claude afterwards. For Claude.ai / Desktop chat, zip `skills/forma/` and upload it under Settings → Capabilities → Skills, then add the MCP server from [For AI Agents](#for-ai-agents).
+
 ## Features
 
 - **Declarative `Forma-Pipe` Language:** Chain primitives and ops cleanly (`box | bevel | shell | cut`) with semantic selectors (`vertical`, `top_rim`, `bottom_rim`, `outer_rim`, `top`, `sides`)—zero fragile integer vertex indices.

@@ -1,0 +1,11 @@
+{
+  "name": "forma",
+  "owner": { "name": "prateekroonwal" },
+  "plugins": [
+    {
+      "name": "forma",
+      "source": "./",
+      "description": "Forma 3D modeling skill + MCP server: build, check and export watertight 3D models."
+    }
+  ]
+}

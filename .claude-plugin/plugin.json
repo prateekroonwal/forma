@@ -1,0 +1,17 @@
+{
+  "name": "forma",
+  "description": "Forma 3D modeling skill + MCP server: build, check and export watertight models (STL, 3MF, GLB, STEP, OBJ, SVG, PNG).",
+  "author": {
+    "name": "Prateek Roonwal"
+  },
+  "repository": "https://github.com/prateekroonwal/forma",
+  "keywords": [
+    "3d",
+    "cad",
+    "modeling",
+    "stl",
+    "glb",
+    "step",
+    "mcp"
+  ]
+}
